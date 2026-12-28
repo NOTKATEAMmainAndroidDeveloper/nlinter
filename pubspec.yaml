@@ -1,6 +1,7 @@
 name: nlinter
 description: Shared Dart and Flutter analysis presets.
 version: 1.0.0
+homepage: https://github.com/NOTKATEAMmainAndroidDeveloper/nlinter
 
 environment:
   sdk: ^3.11.0
