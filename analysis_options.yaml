@@ -1,0 +1,9 @@
+include: package:nlinter/dart.yaml
+
+analyzer:
+  errors:
+    public_member_api_docs: ignore
+
+plugins:
+  nlinter:
+    path: .

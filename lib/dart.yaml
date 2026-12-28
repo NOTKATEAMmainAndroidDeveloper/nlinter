@@ -1,0 +1,29 @@
+include: package:lints/recommended.yaml
+
+linter:
+  rules:
+    prefer_single_quotes: true
+    always_put_required_named_parameters_first: true
+    lines_longer_than_80_chars: false
+    avoid_redundant_argument_values: false
+    prefer_if_elements_to_conditional_expressions: false
+    require_trailing_commas: true
+    always_declare_return_types: true
+    strict_top_level_inference: false
+    prefer_typing_uninitialized_variables: false
+    sort_pub_dependencies: true
+    public_member_api_docs: true
+
+formatter:
+  page_width: 120
+
+plugins:
+  nlinter:
+    diagnostics:
+      line_length: true
+      newline_before_return: true
+      newline_around_if: true
+      prefer_single_line_if: true
+      prefer_ternary_over_if_else: true
+      newline_around_loop: true
+      explicit_declaration_types: true
